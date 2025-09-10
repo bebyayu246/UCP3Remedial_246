@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Barang</title>
+</head>
+<body>
+    <h1>Tambah Barang</h1>
+    <form method="POST">
+        <label>Nama Produk:</label>
+        <input type="text" name="nama_produk"><br><br>
+        <label>Harga:</label>
+        <input type="text" name="harga"><br><br>
+        <label>Stok:</label>
+        <input type="text" name="stok"><br><br>
+        <label>Deskripsi:</label><br>
+        <textarea name="deskripsi"></textarea><br><br>
+        <input type="submit" value="Simpan">
+    </form>
+    <br>
+    <a href="{{ url_for('index') }}">Kembali ke Daftar</a>
+</body>
+</html>
